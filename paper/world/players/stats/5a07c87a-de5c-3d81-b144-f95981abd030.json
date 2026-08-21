@@ -1,0 +1,28 @@
+{
+  "stats": {
+    "minecraft:picked_up": {
+      "minecraft:oak_log": 5,
+      "minecraft:oak_sapling": 6
+    },
+    "minecraft:crafted": {
+      "minecraft:oak_planks": 20
+    },
+    "minecraft:custom": {
+      "minecraft:sprint_one_cm": 1370,
+      "minecraft:time_since_rest": 2693,
+      "minecraft:fall_one_cm": 225,
+      "minecraft:walk_one_cm": 1559,
+      "minecraft:total_world_time": 2693,
+      "minecraft:leave_game": 6,
+      "minecraft:fly_one_cm": 1347,
+      "minecraft:play_time": 2693,
+      "minecraft:jump": 6,
+      "minecraft:time_since_death": 2693
+    },
+    "minecraft:mined": {
+      "minecraft:oak_leaves": 41,
+      "minecraft:oak_log": 5
+    }
+  },
+  "DataVersion": 4903
+}

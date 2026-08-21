@@ -1,0 +1,29 @@
+
+broadcast:
+  enabled: false
+  messages: []
+tell:
+  enabled: false
+  messages: []
+play-sound:
+  enabled: false
+  sound: LEVEL_UP
+smoke-effect:
+  enabled: false
+firework:
+  enabled: false
+kit:
+  enabled: false
+  items: []
+written-books:
+  enabled: false
+  give-item: false
+  title: ''
+  name: ''
+  pages: []
+potion-effects:
+  enabled: false
+  effects: []
+commands:
+  enabled: false
+  commands: []

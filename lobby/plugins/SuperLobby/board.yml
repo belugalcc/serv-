@@ -1,0 +1,8 @@
+
+settings-enable: false
+settings-update-title: 3
+settings-world:
+- lobby
+settings-title:
+- ''
+board: {}

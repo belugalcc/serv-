@@ -1,0 +1,284 @@
+
+debug: false
+newconfig: true
+update-check: true
+prefix: '&6SuperLobby &e>> &7'
+messages: EN
+join-clear-inventory: false
+join-clear-inventory-bypass: false
+join-clear-chat: true
+join-clear-chat-bypass: false
+join-spawn: true
+command-spawn: true
+info-commands: true
+custom-events: true
+disable-achievements: true
+menu: false
+disable-daylight-sensor-interaction:
+  enable: true
+  use-spawn-radius: false
+  world:
+  - lobby
+  - auth
+disable-dropper-interaction:
+  enable: true
+  use-spawn-radius: false
+  world:
+  - lobby
+  - auth
+disable-hopper-interaction:
+  enable: true
+  use-spawn-radius: false
+  world:
+  - lobby
+  - auth
+disable-fence-gate-interaction:
+  enable: true
+  use-spawn-radius: false
+  world:
+  - lobby
+  - auth
+disable-trapdoor-interaction:
+  enable: true
+  use-spawn-radius: false
+  world:
+  - lobby
+  - auth
+disable-button-interaction:
+  enable: true
+  use-spawn-radius: false
+  world:
+  - lobby
+  - auth
+disable-dispenser-interaction:
+  enable: true
+  use-spawn-radius: false
+  world:
+  - lobby
+  - auth
+disable-noteblock-interaction:
+  enable: true
+  use-spawn-radius: false
+  world:
+  - lobby
+  - auth
+disable-armorstands-interaction:
+  enable: true
+  use-spawn-radius: false
+  world:
+  - lobby
+  - auth
+disable-door-interaction:
+  enable: true
+  use-spawn-radius: false
+  world:
+  - lobby
+  - auth
+disable-rain:
+  enable: true
+  use-spawn-radius: false
+  world:
+  - lobby
+  - auth
+disable-block-break:
+  enable: false
+  use-spawn-radius: false
+  world:
+  - lobby
+disable-block-place:
+  enable: false
+  use-spawn-radius: false
+  world:
+  - lobby
+  - auth
+disable-block-burn:
+  enable: true
+  use-spawn-radius: false
+  world:
+  - lobby
+  - auth
+disable-drop-item:
+  enable: false
+  use-spawn-radius: false
+  world:
+  - lobby
+  - auth
+disable-item-move:
+  enable: false
+  use-spawn-radius: false
+  world:
+  - lobby
+  - auth
+disable-item-damage:
+  enable: false
+  use-spawn-radius: false
+  world:
+  - lobby
+  - auth
+disable-pick-up-items:
+  enable: false
+  use-spawn-radius: false
+  world:
+  - lobby
+  - auth
+disable-entity-explode:
+  enable: true
+  use-spawn-radius: false
+  world:
+  - lobby
+  - auth
+disable-damage:
+  enable: true
+  use-spawn-radius: false
+  world:
+  - lobby
+  - auth
+disable-hunger:
+  enable: true
+  use-spawn-radius: false
+  world:
+  - lobby
+  - auth
+disable-death-message:
+  enable: true
+  use-spawn-radius: false
+  world:
+  - lobby
+  - auth
+disable-creature-spawn:
+  enable: true
+  use-spawn-radius: false
+  world:
+  - lobby
+  - auth
+clear-drops-on-death:
+  enable: true
+  use-spawn-radius: false
+  world:
+  - lobby
+  - auth
+lobby-items:
+  enable: false
+  join-server: false
+  respawn: false
+  join-world: false
+  use-spawn-radius: false
+  world:
+  - lobby
+void-tp:
+  enable: true
+  level: 0
+  world:
+  - lobby
+  - auth
+always-day:
+  enable: true
+  world:
+  - lobby
+  - auth
+always-night:
+  enable: false
+  world:
+  - lobby
+  - auth
+frame-protect:
+  enable: true
+  use-spawn-radius: false
+  world:
+  - lobby
+  - auth
+farm-protect:
+  enable: true
+  use-spawn-radius: false
+  world:
+  - lobby
+  - auth
+jump-pads:
+  enable: true
+  plate-block: LIGHT_WEIGHTED_PRESSURE_PLATE
+  plate-block-old: GOLD_PLATE
+  sound: BLOCK_PISTON_EXTEND
+  sound-old: PISTON_EXTEND
+  use-spawn-radius: false
+  world:
+  - lobby
+  - auth
+join-boss-bar:
+  enable: false
+  message: '&3Welcome!'
+  color: BLUE
+  style: NOTCHED_20
+  seconds: 10
+join-tab:
+  enable: false
+  update: 1000
+  header: |-
+    &7
+    &fWelcome to the Network!
+    &7
+  footer: |-
+    &7
+    &7
+join-titles:
+  enable: false
+  fade-in: 20
+  stay: 50
+  fade-out: 10
+  title: '&bWelcome to'
+  sub-title: '&6&lNetwork'
+join-motd:
+  enable: false
+  message:
+  - '&aWelcome to the server!'
+join-action-bar:
+  enable: false
+  seconds: 10
+  message: '&6Welcome!'
+commands-blacklist:
+  enable: true
+  bypass: superlobby.admin
+  list:
+  - /p
+  - /pl
+  - /bukkit:pl
+  - /'?'
+  - /bukkit:?
+  - /help
+  - /bukkit:help
+  - /plugins
+  - /bukkit:plugins
+  - /about
+  - /bukkit:about
+  - /ver
+  - /bukkit:ver
+  - /version
+  - /bukkit:version
+  - /gc
+  - /tps
+  - /me
+  - /bukkit:me
+  - /bukkit:ehelp
+  - /icanhasbukkit
+  - /icanhasspigot
+  - /info
+  - /mc:help
+  - /minecraft:help
+  - /essentials:help
+  - /essentials:ehelp
+  - /perm
+  - /mv
+  - /multiverse-core:mv
+  - /we
+  - /worldedit
+disable-tab-complete:
+  enable: false
+  bypass: superlobby.staff
+  whitelist:
+  - /warp
+  - /menu
+  - /games
+  - /info
+  - /yt
+  - /pay
+  - /tpa
+  - /tpaccept

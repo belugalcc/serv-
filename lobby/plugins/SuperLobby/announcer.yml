@@ -1,0 +1,17 @@
+
+message:
+  enable: false
+  interval: 400
+  list: {}
+titles:
+  enable: false
+  interval: 500
+  list: {}
+bossbar:
+  enable: false
+  interval: 200
+  list: {}
+actionbar:
+  enable: false
+  interval: 300
+  list: {}

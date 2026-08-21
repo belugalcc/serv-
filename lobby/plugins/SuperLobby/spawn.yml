@@ -1,0 +1,8 @@
+
+default:
+  world: lobby
+  x: -241.0
+  y: 153.0
+  z: 152.0
+  yaw: 0.0
+  pitch: 0.0

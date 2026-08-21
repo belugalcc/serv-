@@ -1,0 +1,25 @@
+
+Info:
+  command: info
+  permission: superlobby.info
+  info: []
+Youtubers:
+  command: youtubers
+  permission: superlobby.youtubers
+  info: []
+socialpages:
+  command: socialpages
+  permission: superlobby.socialpages
+  info: []
+rewards:
+  command: rewards
+  permission: superlobby.rewards
+  info: []
+rules:
+  command: rules
+  permission: superlobby.rules
+  info: []
+help:
+  command: help
+  permission: superlobby.help
+  info: []

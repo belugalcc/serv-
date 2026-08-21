@@ -1,0 +1,15 @@
+{
+  "minecraft:recipes/misc/map": {
+    "criteria": {
+      "has_compass": "2026-08-20 13:21:55 -0500"
+    },
+    "done": true
+  },
+  "minecraft:adventure/adventuring_time": {
+    "criteria": {
+      "minecraft:wooded_hills": "2026-08-20 13:21:55 -0500"
+    },
+    "done": false
+  },
+  "DataVersion": 2730
+}

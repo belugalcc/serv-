@@ -1,0 +1,39 @@
+# QuickConnect - Server Selector & Network Teleporter
+
+this-server: "lobby"
+
+compass-enabled-servers:
+  - lobby
+
+gui:
+  title: "&b&lSilect a server"
+
+gui-lore:
+  - "&7Welcome to {server}!"
+  - "&a{players} players online."
+  - "&eClick to join!"
+
+servers:
+  lobby:
+    name: "Lobby"
+    bungee: "lobby"
+    icon: NETHER_STAR
+    slot: 11
+    permission: ""
+    aliases: ["hub", "lobby", "h"]
+
+  survival:
+    name: "Survival"
+    bungee: "survival"
+    icon: GRASS_BLOCK
+    slot: 15
+    permission: ""
+    aliases: ["survival", "s", "sm"]
+
+  eagler:
+    name: "Eagler"
+    bungee: "eagler"
+    icon: FEATHER
+    slot: 13
+    permission: ""
+    aliases: ["eagler", "e", "eg"]
